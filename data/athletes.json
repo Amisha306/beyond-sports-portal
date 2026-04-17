@@ -1,0 +1,81 @@
+{
+  "portal_info": {
+    "name": "Beyond Sports District & State Portal",
+    "version": "1.1.0",
+    "last_updated": "2026-04-17"
+  },
+  "games_list": [
+    {
+      "id": "OUT001",
+      "name": "Cricket T20",
+      "type": "Outdoor",
+      "level": "State",
+      "location": "Mumbai",
+      "date": "2026-09-05"
+    },
+    {
+      "id": "IND001",
+      "name": "Badminton Singles",
+      "type": "Indoor",
+      "level": "State",
+      "location": "Nagpur",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "OUT002",
+      "name": "Football Cup",
+      "type": "Outdoor",
+      "level": "District",
+      "location": "Pune",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "IND002",
+      "name": "Chess Masters",
+      "type": "Indoor",
+      "level": "State",
+      "location": "Mumbai",
+      "date": "2026-08-05"
+    }
+  ],
+  "registered_athletes": [
+    {
+      "reg_id": "REG1001",
+      "name": "Rahul Sharma",
+      "aadhaar": "[Aadhaar Redacted]",
+      "dob": "2007-05-12",
+      "gender": "Male (Boys)",
+      "blood_group": "B+",
+      "age": 18,
+      "weight_kg": 68.5,
+      "height_cm": 175.0,
+      "state": "Maharashtra",
+      "district": "Nagpur",
+      "address": "Flat 402, Sunshine Apartments, Civil Lines, Nagpur - 440001",
+      "game": "Cricket T20",
+      "level": "State",
+      "category": "Under 19",
+      "emergency_contact": "9876543210",
+      "status": "Verified"
+    },
+    {
+      "reg_id": "REG1002",
+      "name": "Priya Verma",
+      "aadhaar": "[Aadhaar Redacted]",
+      "dob": "2004-11-20",
+      "gender": "Female (Girls)",
+      "blood_group": "O+",
+      "age": 21,
+      "weight_kg": 54.0,
+      "height_cm": 162.5,
+      "state": "Maharashtra",
+      "district": "Pune",
+      "address": "House No. 12, Ganeshpuri Colony, Kothrud, Pune - 411038",
+      "game": "Badminton Singles",
+      "level": "State",
+      "category": "Senior",
+      "emergency_contact": "9123456789",
+      "status": "Pending"
+    }
+  ]
+}

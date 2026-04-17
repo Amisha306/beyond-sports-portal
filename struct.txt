@@ -1,0 +1,22 @@
+District_Sports_Portal/
+│
+├── 📂 assets/                  # Static files
+│   ├── 📂 css/                 # Stylesheets
+│   │   └── style.css           # Custom CSS for the portal
+│   ├── 📂 js/                  # JavaScript logic
+│   │   ├── validation.js       # Form validation logic
+│   │   └── app.js              # Main application functionality
+│   └── 📂 images/              # Branding & Logos
+│       └── logo.png            # District Sports logo
+│
+├── 📂 documentation/           # Project reports (Essential for testing)
+│   ├── Test_Plan.pdf           # Strategy of testing
+│   ├── Test_Case_Design.xlsx   # Detailed Pass/Fail cases
+│   └── Defect_Report.docx      # Log of bugs found
+│
+├── 📂 data/                    # For storing mock data
+│   └── athletes.json           # Sample list of registered athletes
+│
+├── index.html                  # Main landing and registration page
+└── README.md                   # Project overview and setup instructions
+|__ schema.sql

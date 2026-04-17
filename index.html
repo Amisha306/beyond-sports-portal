@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEYOND SPORTS | District & State Portal</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#" onclick="showSection('home')">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" width="30" class="me-2" alt="Logo">
+                BEYOND<span>SPORTS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showSection('home')">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showSection('games')">Game List</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showSection('registration')">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showSection('about')">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showSection('contact')">Contact Us</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-outline-info btn-sm px-3" data-bs-toggle="modal" data-bs-target="#authModal" onclick="showLogin()">
+                        Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0" style="background: #050a14; border-top: 4px solid #00d2ff;">
+                <div class="modal-body p-5 text-center" id="authContent">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="homeSection" class="content-section">
+        <div class="hero-box text-center">
+            <div class="doodles">⚽ 🏀 🎾 🏹 🥊</div>
+            <h1 class="display-2 fw-bold">CHASE THE <span class="highlight">GLORY</span></h1>
+            <p class="lead">Official Registration Portal for District & State Level Athletes.</p>
+            <button class="btn-elite mt-3" onclick="showSection('games')">View Tournaments</button>
+        </div>
+    </section>
+
+    <section id="gamesSection" class="content-section d-none py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Upcoming <span class="highlight">Events</span></h2>
+            <div class="row g-4" id="gameCardsContainer">
+            </div>
+        </div>
+    </section>
+
+    <section id="registrationSection" class="content-section d-none py-5">
+        <div class="container">
+            <div class="form-wrapper">
+                <h2 class="text-center mb-4 text-white">Athlete <span class="highlight">Registration</span></h2>
+                <form id="athleteForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="small text-info">Full Name*</label>
+                            <input type="text" id="regName" class="form-control" placeholder="Enter Full Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="small text-info">Aadhaar Number*</label>
+                            <input type="text" id="regAadhaar" class="form-control" placeholder="12-Digit Number" maxlength="12" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="small text-info">Date of Birth*</label>
+                            <input type="date" id="regDOB" class="form-control" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-info">Gender*</label>
+                            <select id="regGender" class="form-select">
+                                <option>Male (Boys)</option>
+                                <option>Female (Girls)</option>
+                                <option>Third Gender</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-info">Blood Group</label>
+                            <select id="regBlood" class="form-select">
+                                <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                                <option>O+</option><option>O-</option><option>AB+</option><option>AB-</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="small text-info">Age*</label>
+                            <input type="number" id="regAge" class="form-control" placeholder="Years" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-info">Weight (kg)*</label>
+                            <input type="number" id="regWeight" class="form-control" placeholder="Weight" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="small text-info">Height (cm)*</label>
+                            <input type="number" id="regHeight" class="form-control" placeholder="Height in CM" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="small text-info">State*</label>
+                            <select id="regState" class="form-select">
+                                <option>Maharashtra</option>
+                                <option>Delhi</option>
+                                <option>Karnataka</option>
+                                <option>Tamil Nadu</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="small text-info">District*</label>
+                            <input type="text" id="regDistrict" class="form-control" placeholder="Enter District" required>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="small text-info">Residential Address*</label>
+                            <textarea id="regAddress" class="form-control" rows="2" placeholder="Full Address (House No, Street, City, Pin Code)" required></textarea>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="small text-info">Competition Level*</label>
+                            <select id="regLevel" class="form-select">
+                                <option>District Level</option>
+                                <option>State Level</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="small text-info">Select Game*</label>
+                            <select id="regGame" class="form-select"></select>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="small text-info">Participation Type*</label>
+                            <select id="regType" class="form-select">
+                                <option>Individual</option>
+                                <option>Team Event</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="small text-info">Emergency Contact Number*</label>
+                            <input type="tel" id="regEmergency" class="form-control" placeholder="Parent/Coach Mobile" required>
+                        </div>
+
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn-elite w-100">SUBMIT REGISTRATION</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="aboutSection" class="content-section d-none py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">About <span class="highlight">Beyond Sports</span></h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <p class="lead">We are dedicated to digitizing the sports ecosystem in India. Our platform connects talented athletes from the district level to state-level recognition, providing a seamless and secure registration process.</p>
+                    <p class="text-muted">Built for speed, security, and the future of Indian Athletics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contactSection" class="content-section d-none py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact <span class="highlight">Support</span></h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="contact-card p-4">
+                        <p><strong>📍 Office:</strong> Sports Complex, Civil Lines, Nagpur</p>
+                        <p><strong>📧 Email:</strong> support@beyondsports.in</p>
+                        <p><strong>📞 Helpline:</strong> +91 712-2233445</p>
+                        <hr class="bg-secondary">
+                        <textarea class="form-control bg-dark text-white border-secondary mb-3" rows="4" placeholder="Your Message..."></textarea>
+                        <button class="btn btn-info w-100">Send Inquiry</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/validation.js"></script>
+
+</body>
+</html>
